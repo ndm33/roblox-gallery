@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Галерея фотографий</title>
+  <meta name="description" content="Простая и быстрая фотогалерея: только фотографии, ничего лишнего." />
+  <link rel="preload" as="image" href="images/photo_01_thumb.jpg">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Галерея</h1>
+  </header>
+
+  <main>
+    <ul class="gallery" id="gallery" aria-label="Фотогалерея">
+      <li class="item">
+        <a href="images/photo_01.jpg" class="lightbox-link" data-index="1">
+          <img src="images/photo_01_thumb.jpg" alt="Фотография 1" loading="lazy" width="600" height="400">
+        </a>
+      </li>
+      <li class="item">
+        <a href="images/photo_02.jpg" class="lightbox-link" data-index="2">
+          <img src="images/photo_02_thumb.jpg" alt="Фотография 2" loading="lazy" width="600" height="400">
+        </a>
+      </li>
+      <li class="item">
+        <a href="images/photo_03.jpg" class="lightbox-link" data-index="3">
+          <img src="images/photo_03_thumb.jpg" alt="Фотография 3" loading="lazy" width="600" height="400">
+        </a>
+      </li>
+      <li class="item">
+        <a href="images/photo_04.jpg" class="lightbox-link" data-index="4">
+          <img src="images/photo_04_thumb.jpg" alt="Фотография 4" loading="lazy" width="600" height="400">
+        </a>
+      </li>
+      <li class="item">
+        <a href="images/photo_05.jpg" class="lightbox-link" data-index="5">
+          <img src="images/photo_05_thumb.jpg" alt="Фотография 5" loading="lazy" width="600" height="400">
+        </a>
+      </li>
+      <li class="item">
+        <a href="images/photo_06.jpg" class="lightbox-link" data-index="6">
+          <img src="images/photo_06_thumb.jpg" alt="Фотография 6" loading="lazy" width="600" height="400">
+        </a>
+      </li>
+      <li class="item">
+        <a href="images/photo_07.jpg" class="lightbox-link" data-index="7">
+          <img src="images/photo_07_thumb.jpg" alt="Фотография 7" loading="lazy" width="600" height="400">
+        </a>
+      </li>
+      <li class="item">
+        <a href="images/photo_08.jpg" class="lightbox-link" data-index="8">
+          <img src="images/photo_08_thumb.jpg" alt="Фотография 8" loading="lazy" width="600" height="400">
+        </a>
+      </li>
+      <li class="item">
+        <a href="images/photo_09.jpg" class="lightbox-link" data-index="9">
+          <img src="images/photo_09_thumb.jpg" alt="Фотография 9" loading="lazy" width="600" height="400">
+        </a>
+      </li>
+      <li class="item">
+        <a href="images/photo_10.jpg" class="lightbox-link" data-index="10">
+          <img src="images/photo_10_thumb.jpg" alt="Фотография 10" loading="lazy" width="600" height="400">
+        </a>
+      </li>
+      <li class="item">
+        <a href="images/photo_11.jpg" class="lightbox-link" data-index="11">
+          <img src="images/photo_11_thumb.jpg" alt="Фотография 11" loading="lazy" width="600" height="400">
+        </a>
+      </li>
+      <li class="item">
+        <a href="images/photo_12.jpg" class="lightbox-link" data-index="12">
+          <img src="images/photo_12_thumb.jpg" alt="Фотография 12" loading="lazy" width="600" height="400">
+        </a>
+      </li>
+
+    </ul>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Просмотр фотографии">
+    <button class="close" id="lbClose" aria-label="Закрыть (Esc)">×</button>
+    <button class="prev" id="lbPrev" aria-label="Предыдущее (←)">‹</button>
+    <div class="stage">
+      <img id="lbImage" alt="Просматриваемое фото">
+    </div>
+    <button class="next" id="lbNext" aria-label="Следующее (→)">›</button>
+  </div>
+
+  <footer class="site-footer">
+    <p>© 2025 Галерея. Сделано с любовью к фотографиям.</p>
+  </footer>
+
+  <script>
+    // Для удобства: передать список изображений в JS
+    window.GALLERY = [{"full": "images/photo_01.jpg", "thumb": "images/photo_01_thumb.jpg"}, {"full": "images/photo_02.jpg", "thumb": "images/photo_02_thumb.jpg"}, {"full": "images/photo_03.jpg", "thumb": "images/photo_03_thumb.jpg"}, {"full": "images/photo_04.jpg", "thumb": "images/photo_04_thumb.jpg"}, {"full": "images/photo_05.jpg", "thumb": "images/photo_05_thumb.jpg"}, {"full": "images/photo_06.jpg", "thumb": "images/photo_06_thumb.jpg"}, {"full": "images/photo_07.jpg", "thumb": "images/photo_07_thumb.jpg"}, {"full": "images/photo_08.jpg", "thumb": "images/photo_08_thumb.jpg"}, {"full": "images/photo_09.jpg", "thumb": "images/photo_09_thumb.jpg"}, {"full": "images/photo_10.jpg", "thumb": "images/photo_10_thumb.jpg"}, {"full": "images/photo_11.jpg", "thumb": "images/photo_11_thumb.jpg"}, {"full": "images/photo_12.jpg", "thumb": "images/photo_12_thumb.jpg"}];
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
